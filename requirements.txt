@@ -1,0 +1,5 @@
+mcp>=1.9,<2
+langchain>=1,<2
+langchain-mcp-adapters>=0.1,<1
+langchain-ollama>=1,<2
+streamlit>=1.40,<2

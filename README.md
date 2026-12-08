@@ -1,4 +1,4 @@
-# mcptravl · Local MCP travel planner
+# MCP Travel · Local MCP travel planner
 
 Plan a trip for one traveler with a local Ollama model, five Model Context Protocol (MCP) tools, and a Streamlit interface. Watch the tool calls as LangChain builds an itinerary and a critic reviews it. Once the dependencies and model are downloaded, the planner runs offline without API keys.
 
@@ -7,8 +7,8 @@ Plan a trip for one traveler with a local Ollama model, five Model Context Proto
 Install Python 3.12, Git, and Ollama. Start Ollama, then open PowerShell and clone the repository.
 
 ```powershell
-git clone https://github.com/achrafbouiguigne/mcptravl.git
-cd mcptravl
+git clone https://github.com/achrafbouiguigne/mcp-travel.git
+cd mcp-travel
 ```
 
 ## 1. Prepare the environment
